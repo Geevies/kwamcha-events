@@ -1,37 +1,100 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Website</title>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10170f">
+    <meta name="description" content="Immersive virtual-reality trials hosted by Ta'Akaix'Kwamcha K'lax of the Vedhra brood.">
+    <title>Kwamcha's Trials</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
 
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      max-width: 800px;
-      margin: 80px auto;
-      padding: 0 20px;
-      background: #111;
-      color: #eee;
-    }
+  <body>
+    <a class="skip-link" href="#trials">Skip to trials</a>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Kwamcha's Trials, home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 3 41 13v22L24 45 7 35V13L24 3Z"/><path d="m14 16 10 6 10-6M24 22v13M17 31l7 4 7-4"/></svg></span>
+        <span>Kwamcha's Trials</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#trials">Trials</a>
+        <a href="#protocol">Protocol</a>
+        <a class="nav-cta" href="#trials">View invitations</a>
+      </nav>
+    </header>
 
-    h1 {
-      font-size: 3rem;
-    }
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Vedhra brood transmission</p>
+          <h1 id="hero-title">Live another life.<br><em>Return changed.</em></h1>
+          <p class="hero-intro">Immersive virtual-reality trials of survival, strategy, and shared memory—hosted by Ta'Akaix'Kwamcha K'lax.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#trials">Explore the trials <span aria-hidden="true">↘</span></a>
+            <a class="text-link" href="#about">A message from Kwamcha <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
 
-    a {
-      color: #7abaff;
-    }
-  </style>
-</head>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="signal-card">
+            <div class="signal-topline"><span>SIMULATION LINK</span><span class="signal-status"><i></i> STANDBY</span></div>
+            <svg class="signal-glyph" viewBox="0 0 240 240">
+              <path class="glyph-faint" d="M120 14 211 67v106l-91 53-91-53V67l91-53Z"/>
+              <path d="M120 46 183 83v74l-63 37-63-37V83l63-37Z"/>
+              <circle cx="120" cy="120" r="35"/>
+              <path d="M120 85v70M85 120h70M95 95l50 50M145 95l-50 50"/>
+              <circle cx="120" cy="120" r="8" class="glyph-core"/>
+            </svg>
+            <div class="signal-data"><span>MEMORY<br><b>STABLE</b></span><span>DURATION<br><b>VARIABLE</b></span><span>LINK<br><b>SECURE</b></span></div>
+          </div>
+        </div>
+      </section>
 
-<body>
-  <h1>Hello!</h1>
+      <section class="host-note" id="about" aria-labelledby="host-title">
+        <p class="section-label">01 / Your host</p>
+        <div class="host-grid">
+          <h2 id="host-title">A lesson is best remembered when it is <em>lived.</em></h2>
+          <div>
+            <p>Each trial places you inside a carefully reconstructed life. You will adapt, depend upon one another, and carry its lessons back with you.</p>
+            <p class="signature">— Ta'Akaix'Kwamcha K'lax <span>of the Vedhra brood</span></p>
+          </div>
+        </div>
+      </section>
 
-  <p>This is my first GitHub Pages website.</p>
+      <section class="trials" id="trials" aria-labelledby="trials-title">
+        <div class="section-heading">
+          <div><p class="section-label">02 / Trial archive</p><h2 id="trials-title">Choose your memory</h2></div>
+          <p>Review the briefing, then RSVP through the secured Google Forms link when a trial is accepting participants.</p>
+        </div>
+        <div class="event-list" id="event-list" aria-live="polite"></div>
+      </section>
 
-  <p>
-    Hosted for free using GitHub Pages.
-  </p>
-</body>
+      <section class="protocol" id="protocol" aria-labelledby="protocol-title">
+        <div><p class="section-label">03 / Before linking</p><h2 id="protocol-title">Trial protocol</h2></div>
+        <ol class="protocol-list">
+          <li><span>01</span><div><h3>Read the briefing</h3><p>Every simulation has a role, objective, and different demands.</p></div></li>
+          <li><span>02</span><div><h3>Submit your RSVP</h3><p>Your response is securely collected through Google Forms.</p></div></li>
+          <li><span>03</span><div><h3>Await the transmission</h3><p>Selected participants receive timing and final preparation details.</p></div></li>
+        </ol>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 3 41 13v22L24 45 7 35V13L24 3Z"/><path d="m14 16 10 6 10-6M24 22v13"/></svg></span><span>Kwamcha's Trials</span></a>
+      <p>An independent roleplay event hub. RSVP data is handled by Google Forms.</p>
+      <a href="#top">Return to top ↑</a>
+    </footer>
+
+    <dialog class="event-dialog" id="event-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" type="button" aria-label="Close briefing">×</button>
+      <div id="dialog-content"></div>
+    </dialog>
+  </body>
 </html>
